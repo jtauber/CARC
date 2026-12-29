@@ -254,7 +254,7 @@ separate them out.</summary>
 &lt;p&gt;As mentioned in an earlier post: of the &lt;strong&gt;12,450&lt;/strong&gt; disks in the initial Apple II Disk Corpus,
 &lt;strong&gt;7,092&lt;/strong&gt; appear to have a regular DOS 3.3 VTOC (based on the values at offsets &lt;code&gt;$03&lt;/code&gt;, &lt;code&gt;$27&lt;/code&gt;, &lt;code&gt;$34&lt;/code&gt;, &lt;code&gt;$35&lt;/code&gt;, &lt;code&gt;$36&lt;/code&gt;, &lt;code&gt;$37&lt;/code&gt;).
 Of those, &lt;strong&gt;6,998&lt;/strong&gt; have a CATALOG starting on Track &lt;code&gt;$11&lt;/code&gt; Sector &lt;code&gt;$0F&lt;/code&gt; and that’s what I decided to explore for this post.&lt;/p&gt;
-&lt;p&gt;There are a total of &lt;strong&gt;150,558&lt;/strong&gt; files.&lt;/p&gt;
+&lt;p&gt;There are a total of &lt;strong&gt;150,588&lt;/strong&gt; files.&lt;/p&gt;
 &lt;p&gt;The most common file types are:&lt;/p&gt;
 &lt;table class=&#34;table&#34;&gt;
   &lt;tr&gt;&lt;td&gt;&lt;code&gt;$04&lt;/code&gt;&lt;/td&gt;&lt;td&gt;BINARY&lt;/td&gt;&lt;td style=&#34;text-align: right;&#34;&gt;82,357&lt;/td&gt;&lt;/tr&gt;

@@ -9,7 +9,7 @@ As mentioned in an earlier post: of the **12,450** disks in the initial Apple II
 **7,092** appear to have a regular DOS 3.3 VTOC (based on the values at offsets `$03`, `$27`, `$34`, `$35`, `$36`, `$37`).
 Of those, **6,998** have a CATALOG starting on Track `$11` Sector `$0F` and that’s what I decided to explore for this post.
 
-There are a total of **150,558** files.
+There are a total of **150,588** files.
 
 The most common file types are:
 
