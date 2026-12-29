@@ -1,6 +1,8 @@
 # CARC
 Corpus Analysis of Retro Code
 
+The results are written up on the site: <https://jtauber.github.io/CARC/>
+
 ## Background
 
 While there has been digital humanities work on old code, I'm not aware of any straight up application of corpus linguistic approaches to its study.
@@ -13,8 +15,27 @@ The acronym is a Tolkien reference, "Carc" being a legendary raven from the past
 
 - 6502 and Z80 machine code
 
-## First Steps
+## The Apple II Disk Corpus
 
-- build a corpus of 6502 and Z80 machine code with useful metadata
-  - download Apple II disk images
+So far the corpus is **12,450 different Apple II disk images** from the [Asimov archive](https://www.apple.asimov.net/). The images themselves aren't in this repo, but it has the scripts that choose, download and dedupe them (see [`corpus-prep/apple2/`](corpus-prep/apple2/)).
 
+[`corpus-prep/apple2/tags.json`](corpus-prep/apple2/tags.json) describes every disk, so you can ask some questions without downloading any:
+
+- `path`: where the disk is in the archive
+- `boot_first_six`: the first six bytes of its boot sector
+- `vtoc_03_27`, `vtoc_34_35_36_37`, `vtoc_volume_number`, `vtoc_catalog_loc`: details of its volume table of contents (VTOC), if it has a regular DOS 3.3 one
+- `catalog_files`: the type, name and size in sectors of each file, for the 6,998 disks with a normal DOS 3.3 catalog
+
+The scripts `some_counts.py`, `4am_counts.py` and `basic_counts.py` in [`corpus-prep/apple2/tagging/`](corpus-prep/apple2/tagging/) need only this file.
+
+## Results So Far
+
+- **Bytes:** the most common byte values are `00`, `20` and `A0` ([post](https://jtauber.github.io/CARC/2025/10/10/ranking-byte-values-in-the-apple-ii-disk-corpus/)).
+- **Boot sectors:** 7,476 disks start like DOS 3.3 and 2,653 like ProDOS ([post](https://jtauber.github.io/CARC/2025/10/12/boot-sector-types-in-the-apple-ii-disk-corpus/)).
+- **Files:** the 6,998 disks with a normal catalog hold 150,588 files. 55% are binary and 23% are Applesoft BASIC ([post](https://jtauber.github.io/CARC/2025/10/20/what-is-in-the-catalog-of-each-disk/)).
+- **Applesoft BASIC:** in 25,464 different programs, the most common tokens are `=`, `PRINT` and `IF` ([post](https://jtauber.github.io/CARC/2025/11/06/most-frequent-applesoft-basic-tokens/)).
+
+## Still To Do
+
+- count instructions, which means telling machine code from data first, and so find out whether `LDA` really is the most common
+- add Z80 machine code
